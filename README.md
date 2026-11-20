@@ -63,20 +63,50 @@
 
 </div>
 
+## 💼 Experience
+
+**동아일보 전략영상팀** Backend Engineer Intern (2026.10 ~ 현재)
+- 백엔드 서비스 신규 개발과 AWS 인프라 구성, 배포 자동화
+- 운영 중인 서비스의 장애 원인 분석과 성능 개선
+
 ## 🚀 Projects
 
-| 프로젝트 | 한 줄 소개 | 기술 |
-| --- | --- | --- |
-| [NOOK](https://github.com/UMC-NOOK/Server) | 독서 기록·서재 관리 서비스 | Spring Boot, Redis, AWS |
-| [Linku](https://github.com/LinkYou-2025/LinkU_backend) | 링크 저장 서비스 | Spring Boot, Redis, AWS |
-| [먹어도돼?](https://github.com/pp11t5/GERD_BE) | 만성 위장 질환 관리 서비스 | Spring Boot, Kotlin, PostgreSQL |
-| [GAMO](https://github.com/GAMO-2025/gamo_2025) 🏆 | 가족 편지·영상통화·앨범 서비스, 캡스톤디자인 공모전 대상 | Spring Boot, WebRTC |
-| [Let's Eat](https://github.com/PairMate/pairmate_backend) | 마이크로서비스 기반 아동급식카드 플랫폼 | Spring Cloud, Kubernetes, Naver Cloud |
-| [TAMINGO](https://github.com/TAMINGO-UMC/TAMINGO_BE) | 시간·이동 관리 iOS 서비스 백엔드 | Spring Boot, PostgreSQL, Redis |
+### [먹어도돼?](https://github.com/pp11t5/GERD_BE)
+만성 위장 질환 식단 관리 앱, 데모 버전 3개월째 운영 중, 백엔드 기여도 100%
+- Gemini 호출로 DB 연결이 묶이는 문제를 막기 위한 **트랜잭션 분리와 CircuitBreaker**
+- 검색 서버 없이 오타까지 잡기 위한 **pg_trgm 자모 분해 검색**
+- 성과: **외부 AI 호출 중 DB 연결 점유 최대 3초 → 0초**
+
+### [NOOK](https://github.com/UMC-NOOK/Server)
+독서 기록과 서재 관리 서비스
+- 조회마다 재계산하던 홈 통계를 없애기 위한 **Redis ZSET 캐싱**
+- 배포 중 다운타임을 없애기 위한 **Terraform 기반 Blue/Green 무중단 배포**
+- 성과: **홈 통계 API 최대 77% 단축(평균 18%, p95 20%), 배포 다운타임 0초**
+
+### [Linku](https://github.com/LinkYou-2025/LinkU_backend)
+링크 관리 서비스, Google Play 출시, 인증과 세션 및 알림 담당, 백엔드 기여도 40%
+- 전체 유저를 한 번에 읽던 배치를 바꾸기 위해 **Spring Batch 청크 처리로 전환**
+- 동시 로그인에도 기기 수 제한이 깨지지 않게 하는 **Redis 기반 원자 처리**
+
+### [GAMO](https://github.com/GAMO-2025/gamo_2025) 🏆
+가족 영상통화, 사진, 편지 공유 서비스, 영상통화와 STT 담당
+- 동시 요청 시 통화 상태 꼬임을 막기 위한 **락 기반 통화 상태 기반 설계**
+- 성과: **Made in SungShin 공모전 캡스톤디자인 부문 대상**
+
+### [Let's Eat](https://github.com/PairMate/pairmate_backend)
+마이크로서비스 기반 아동급식카드 플랫폼 (Spring Cloud, Kubernetes, Naver Cloud)
+
+### [TAMINGO](https://github.com/TAMINGO-UMC/TAMINGO_BE)
+시간과 이동 관리 iOS 서비스 백엔드 (Spring Boot, PostgreSQL, Redis)
 
 ## 🏅 Activities
 
 - **UMC** 3기 · 8기 · 9기(파트장) · 10기(파트장)
-- **9oormthon DEEP DIVE** 풀스택 수료, 최종 우수상
-- **소프트웨어 경진대회** 은상 (2023)
+- **9oormthon DEEP DIVE** 풀스택 수료
 - **프로그라피 11기** BE 파트
+
+## 🏆 Awards
+
+- 2026.02 성신여대 Made in SungShin 공모전 캡스톤디자인 부문 대상 (GAMO)
+- 2025.02 구름톤 딥다이브 풀스택 과정 프로젝트 최종 우수상
+- 2023.09 성신여대 컴퓨터공학과 소프트웨어 경진대회 은상
