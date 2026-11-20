@@ -2,8 +2,10 @@
 
 저는 팀과 함께 서비스를 기획부터 배포까지 끌고 가는 백엔드 개발자입니다.
 
-성신여자대학교 컴퓨터공학과 졸업 (2026.08)
+성신여자대학교 컴퓨터공학과 졸업 (2026.08)<br>
 성신여자대학교 융합보안공학과 부전공
+
+[![Web Portfolio](https://img.shields.io/badge/🚀_Web_Portfolio-Visit_Site_→-FF4D4F?style=for-the-badge&logo=githubpages&logoColor=white)](https://jiwonlee42.github.io/portfolio_web/)
 
 [![Velog](https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@jayaione_ele)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ljw56b@gmail.com)
@@ -78,19 +80,19 @@
 - 성과: **외부 AI 호출 중 DB 연결 점유 최대 3초 → 0초**
 
 ### [NOOK](https://github.com/UMC-NOOK/Server)
-독서 기록과 서재 관리 서비스
+독서 기록과 서재 관리 서비스, 백엔드 기여도 60%
 - 조회마다 재계산하던 홈 통계를 없애기 위한 **Redis ZSET 캐싱**
 - 배포 중 다운타임을 없애기 위한 **Terraform 기반 Blue/Green 무중단 배포**
 - 성과: **홈 통계 API 최대 77% 단축(평균 18%, p95 20%), 배포 다운타임 0초**
 
 ### [Linku](https://github.com/LinkYou-2025/LinkU_backend)
 링크 관리 서비스, Google Play 출시, 인증과 세션 및 알림 담당, 백엔드 기여도 40%
-- 전체 유저를 한 번에 읽던 배치를 바꾸기 위해 **Spring Batch 청크 처리로 전환**
-- 동시 로그인에도 기기 수 제한이 깨지지 않게 하는 **Redis 기반 원자 처리**
+- 전체 유저를 한 번에 읽던 배치를 바꾸기 위한 **Spring Batch 청크 처리와 키셋 페이징**
+- 동시 로그인에도 기기 수 제한이 깨지지 않게 하는 **Redis Lua Script 원자 처리**
 
 ### [GAMO](https://github.com/GAMO-2025/gamo_2025) 🏆
 가족 영상통화, 사진, 편지 공유 서비스, 영상통화와 STT 담당
-- 동시 요청 시 통화 상태 꼬임을 막기 위한 **락 기반 통화 상태 기반 설계**
+- 동시 요청 시 통화 상태 꼬임을 막기 위한 **락 기반 통화 상태 머신 설계**
 - 성과: **Made in SungShin 공모전 캡스톤디자인 부문 대상**
 
 ### [Let's Eat](https://github.com/PairMate/pairmate_backend)
@@ -103,7 +105,7 @@
 
 - **UMC** 3기 · 8기 · 9기(파트장) · 10기(파트장)
 - **9oormthon DEEP DIVE** 풀스택 수료
-- **프로그라피 11기** BE 파트
+- **프로그라피 11기** BE 파트 수료
 
 ## 🏆 Awards
 
