@@ -67,7 +67,7 @@
 
 ## 💼 Experience
 
-**동아일보 전략영상팀** Backend Engineer Intern (2026.10 ~ 현재)
+Backend Engineer Intern (2026.10 ~ 현재)
 - 백엔드 서비스 신규 개발과 AWS 인프라 구성, 배포 자동화
 - 운영 중인 서비스의 장애 원인 분석과 성능 개선
 
