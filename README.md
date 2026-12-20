@@ -6,6 +6,7 @@
 성신여자대학교 융합보안공학과 부전공
 
 [![Web Portfolio](https://img.shields.io/badge/🚀_Web_Portfolio-Visit_Site_→-FF4D4F?style=for-the-badge&logo=githubpages&logoColor=white)](https://jiwonlee42.github.io/portfolio_web/)
+[![Tech Blog](https://img.shields.io/badge/📝_Tech_Blog-jiwon.log_→-1F8F5C?style=for-the-badge&logo=githubpages&logoColor=white)](https://jiwonlee42.github.io/dev-blog/)
 
 [![Velog](https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@jayaione_ele)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ljw56b@gmail.com)
@@ -78,22 +79,26 @@ Backend Engineer Intern (2026.10 ~ 현재)
 - Gemini 호출로 DB 연결이 묶이는 문제를 막기 위한 **트랜잭션 분리와 CircuitBreaker**
 - 검색 서버 없이 오타까지 잡기 위한 **pg_trgm 자모 분해 검색**
 - 성과: **외부 AI 호출 중 DB 연결 점유 최대 3초 → 0초**
+- 📝 [한글 오타 보정: pg_trgm과 자모 분해](https://jiwonlee42.github.io/dev-blog/p/korean-typo-pg-trgm/) · [판정 조회와 저장의 트랜잭션 나누기](https://jiwonlee42.github.io/dev-blog/p/meal-record-transaction/) · [늦게 끝난 AI 분석이 최신 결과를 덮어쓰지 않게](https://jiwonlee42.github.io/dev-blog/p/symptom-analysis-version/)
 
 ### [NOOK](https://github.com/UMC-NOOK/Server)
 독서 기록과 서재 관리 서비스, 백엔드 기여도 60%
 - 조회마다 재계산하던 홈 통계를 없애기 위한 **Redis ZSET 캐싱**
 - 배포 중 다운타임을 없애기 위한 **Terraform 기반 Blue/Green 무중단 배포**
 - 성과: **홈 통계 API 최대 77% 단축(평균 18%, p95 20%), 배포 다운타임 0초**
+- 📝 [월별 통계: 날짜 함수 제거와 Redis ZSet 캐싱](https://jiwonlee42.github.io/dev-blog/p/nook-monthly-stats/) · [블루그린 배포에서 만난 502](https://jiwonlee42.github.io/dev-blog/p/nook-blue-green-deploy/) · [dev에서 검증한 이미지를 그대로 운영으로](https://jiwonlee42.github.io/dev-blog/p/nook-cicd-pipeline/)
 
 ### [Linku](https://github.com/LinkYou-2025/LinkU_backend)
 링크 관리 서비스, Google Play 출시, 인증과 세션 및 알림 담당, 백엔드 기여도 40%
 - 전체 유저를 한 번에 읽던 배치를 바꾸기 위한 **Spring Batch 청크 처리와 키셋 페이징**
 - 동시 로그인에도 기기 수 제한이 깨지지 않게 하는 **Redis Lua Script 원자 처리**
+- 📝 [큐레이션 배치 스레드 풀 셀프 데드락](https://jiwonlee42.github.io/dev-blog/p/linku-batch-threadpool-deadlock/) · [링크 추천 OOM: HQL 파서가 터졌다](https://jiwonlee42.github.io/dev-blog/p/linku-recommend-oom/)
 
 ### [GAMO](https://github.com/GAMO-2025/gamo_2025) 🏆
 가족 영상통화, 사진, 편지 공유 서비스, 영상통화와 STT 담당
 - 동시 요청 시 통화 상태 꼬임을 막기 위한 **락 기반 통화 상태 머신 설계**
 - 성과: **Made in SungShin 공모전 캡스톤디자인 부문 대상**
+- 📝 [WebRTC 통화에서 서버는 신호만 나른다](https://jiwonlee42.github.io/dev-blog/p/gamo-webrtc-signaling/)
 
 ### [Let's Eat](https://github.com/PairMate/pairmate_backend)
 마이크로서비스 기반 아동급식카드 플랫폼 (Spring Cloud, Kubernetes, Naver Cloud)
